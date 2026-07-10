@@ -1,12 +1,10 @@
-@import 'tailwindcss/base';
-@import 'tailwindcss/components';
-@import 'tailwindcss/utilities';
+@import "tailwindcss";
 
 @layer base {
   :root {
     color-scheme: dark;
   }
-
+  
   body {
     background-color: #050816;
     color: #ffffff;
@@ -21,7 +19,7 @@
   }
 }
 
-/* Premium scrollbar setup */
+/* Premium premium scrollbar setup */
 ::-webkit-scrollbar {
   width: 8px;
 }

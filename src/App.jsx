@@ -3,6 +3,7 @@ import SmoothScroll from './components/layout/SmoothScroll';
 import CustomCursor from './animations/CustomCursor';
 import Preloader from './components/ui/Preloader';
 import Navbar from './components/layout/Navbar';
+import Hero from './components/sections/Hero';
 import { AnimationProvider } from './context/AnimationContext';
 
 function App() {
@@ -20,15 +21,8 @@ function App() {
             <div className="absolute bottom-[20%] right-[-10%] w-[45vw] h-[45vw] rounded-full bg-accent/5 blur-[100px]" />
           </div>
 
-          {/* Global Layout Frame */}
-          <main className="relative z-10 w-full flex flex-col items-center justify-center min-h-screen px-4">
-            <h1 className="text-5xl md:text-7xl font-bold tracking-tight text-center bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400 font-display">
-              The Future of Education
-            </h1>
-            <p className="mt-4 text-gray-400 text-center max-w-md font-sans text-lg">
-              Building an ultra-premium digital experience for India's elite institute.
-            </p>
-          </main>
+          {/* Structural Layout Loop */}
+          <Hero />
         </div>
       </SmoothScroll>
     </AnimationProvider>

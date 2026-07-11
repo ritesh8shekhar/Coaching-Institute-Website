@@ -7,6 +7,7 @@ import Hero from './components/sections/Hero';
 import LiveStats from './components/sections/LiveStats';
 import WhyChooseUs from './components/sections/WhyChooseUs';
 import Courses from './components/sections/Courses';
+import Faculty from './components/sections/Faculty';
 import { AnimationProvider } from './context/AnimationContext';
 
 function App() {
@@ -29,6 +30,7 @@ function App() {
           <LiveStats />
           <WhyChooseUs />
           <Courses />
+          <Faculty />
         </div>
       </SmoothScroll>
     </AnimationProvider>

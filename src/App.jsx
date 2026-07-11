@@ -8,6 +8,7 @@ import LiveStats from './components/sections/LiveStats';
 import WhyChooseUs from './components/sections/WhyChooseUs';
 import Courses from './components/sections/Courses';
 import Faculty from './components/sections/Faculty';
+import Timeline from './components/sections/Timeline';
 import { AnimationProvider } from './context/AnimationContext';
 
 function App() {
@@ -31,6 +32,7 @@ function App() {
           <WhyChooseUs />
           <Courses />
           <Faculty />
+          <Timeline />
         </div>
       </SmoothScroll>
     </AnimationProvider>
